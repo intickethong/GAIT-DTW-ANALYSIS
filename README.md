@@ -149,6 +149,30 @@ Generated outputs include:
 
 ---
 
+## Example Results
+
+### Group Mean Knee Flexion Waveform
+
+![Group Mean Knee Flexion](results/figures/group/group_mean_walk_run.png)
+
+### DTW Example: Walk vs Run
+
+![DTW Walk vs Run](results/figures/dtw/walk1_vs_run1_dtw.png)
+
+### Group DTW Results
+
+![Group DTW](results/figures/group/dtw_normalized_distance_group_bar.png)
+
+### Group RMSD Results
+
+![Group RMSD](results/figures/group/rmsd_group_bar.png)
+
+### Group SPM Result
+
+![Group SPM](results/figures/group/spm_walk_vs_run_group.png)
+
+---
+
 ## Key Findings
 
 * Walking and running exhibited distinct knee flexion patterns.
