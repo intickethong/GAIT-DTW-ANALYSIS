@@ -1,0 +1,13 @@
+subject,condition,file,n_ic,n_cycles,ic_marker,knee_method,ankle_method
+s1,walk,s1_walk_t1.c3d,6,5,"[16, 123, 237, 354, 470, 582]",midpoint,midpoint
+s1,run,s1_run_t1.c3d,6,5,"[12, 81, 151, 222, 291, 361]",midpoint,midpoint
+s2,walk,s2_walk_t1.c3d,6,5,"[24, 129, 239, 347, 458, 568]",midpoint,midpoint
+s2,run,s2_run_t1.c3d,6,5,"[13, 79, 145, 212, 280, 347]",lateral_only,lateral_only
+s3,walk,s3_walk_t1.c3d,6,5,"[16, 123, 229, 336, 441, 547]",lateral_only,lateral_only
+s3,run,s3_run_t1.c3d,6,5,"[13, 80, 148, 215, 282, 348]",lateral_only,lateral_only
+s4,walk,s4_walk_t1.c3d,6,5,"[18, 128, 245, 361, 472, 601]",lateral_only,lateral_only
+s4,run,s4_run_t1.c3d,6,5,"[14, 85, 154, 223, 292, 360]",lateral_only,lateral_only
+s5,walk,s5_walk_t1.c3d,6,5,"[21, 130, 239, 349, 456, 569]",lateral_only,lateral_only
+s5,run,s5_run_t1.c3d,6,5,"[16, 88, 162, 233, 305, 377]",lateral_only,lateral_only
+s6,walk,s6_walk_t1.c3d,6,5,"[20, 136, 245, 358, 470, 582]",lateral_only,lateral_only
+s6,run,s6_run_t1.c3d,6,5,"[16, 80, 145, 208, 273, 338]",lateral_only,lateral_only

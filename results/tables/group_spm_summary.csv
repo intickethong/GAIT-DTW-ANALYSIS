@@ -1,0 +1,2 @@
+Comparison,Test,Alpha,N subjects,H0 rejected,Note
+Walk vs Run,SPM paired t-test,0.05,6,True,Group-level SPM analysis using subject-level mean knee flexion waveforms.

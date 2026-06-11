@@ -1,0 +1,2 @@
+Comparison,Test,Alpha,Walk n,Run n,Note
+Walk vs Run,SPM independent t-test,0.05,2,2,Practice example using two gait cycles from one subject; not a valid group-level inference.

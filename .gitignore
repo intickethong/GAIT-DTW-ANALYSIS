@@ -1,0 +1,26 @@
+# Python
+
+**pycache**/
+*.pyc
+
+# Jupyter
+
+.ipynb_checkpoints/
+
+# VSCode
+
+.vscode/
+
+# Raw gait data
+
+data/raw/
+*.c3d
+
+# Temporary files
+
+*.tmp
+
+# OS files
+
+.DS_Store
+Thumbs.db
